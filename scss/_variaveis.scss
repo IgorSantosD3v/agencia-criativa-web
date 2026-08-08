@@ -1,0 +1,37 @@
+// ==========================================================================
+// _variaveis.scss
+// Design tokens do projeto: cores, tipografia, espaçamentos e layout.
+// Centralizar aqui evita valores "mágicos" espalhados pelos componentes.
+// ==========================================================================
+
+// --- Cores ---
+$color-bg: #F5F4F0;
+$color-ink: #1A1A1D;
+$color-ink-soft: #55555C;
+$color-surface: #FFFFFF;
+$color-dark: #14141A;
+$color-primary: #5B3FF2;
+$color-primary-dark: #4529D8;
+$color-accent: #C4F135;
+$color-border: #E4E2DA;
+
+// --- Tipografia ---
+$font-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+$font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+// --- Espaçamentos (escala consistente, usada com o mixin de espaçamento) ---
+$space-xs: 0.5rem;
+$space-sm: 1rem;
+$space-md: 1.5rem;
+$space-lg: 2.5rem;
+$space-xl: 4rem;
+$space-2xl: 6rem;
+
+// --- Layout ---
+$container-width: 1160px;
+$radius: 10px;
+$transition: 0.2s ease;
+
+// --- Breakpoints (usados pelo mixin respond-to em _mixins.scss) ---
+$breakpoint-tablet: 900px;
+$breakpoint-mobile: 640px;

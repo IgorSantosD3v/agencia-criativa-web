@@ -1,0 +1,12 @@
+{
+  "name": "agencia-criativa-web",
+  "version": "1.0.0",
+  "description": "Landing page da Vértice, agência criativa web — projeto de estudo (HTML, SASS/BEM).",
+  "scripts": {
+    "build": "sass scss/estilos.scss css/estilos.css --style=expanded --no-source-map",
+    "watch": "sass --watch scss/estilos.scss css/estilos.css --style=expanded --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}

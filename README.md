@@ -21,13 +21,63 @@ Modifier)** e boas práticas de organização, reuso e manutenção de estilos.
 - Garantir **responsividade completa** com breakpoints para tablet (900px) e
   mobile (640px), incluindo menu hambúrguer funcional em telas pequenas.
 
+## 🧪 Etapa 2 — Migração para SASS
+
+O CSS foi convertido para **SASS**, dividido em partials organizados por
+responsabilidade e compilado via Node.js.
+
+### Estrutura dos partials (`scss/`)
+
+| Arquivo               | Responsabilidade                                             |
+|------------------------|---------------------------------------------------------------|
+| `_variaveis.scss`      | Cores, tipografia, espaçamentos, breakpoints                  |
+| `_mixins.scss`         | Mixins reutilizáveis (`respond-to`, `button-base`, `grid-columns`, `section-spacing`, `flex-between`) |
+| `_base.scss`           | Reset, tipografia base, utilitários globais (`.container`, `.section-title`) |
+| `_layout.scss`         | Header, hero, seções da página e footer                       |
+| `_componentes.scss`    | Botões, cards, depoimento e formulário (componentes BEM reutilizáveis) |
+| `estilos.scss`         | Arquivo principal — importa todos os partials com `@use`      |
+
+### Recursos SASS aplicados
+
+- **Variáveis** para cores, espaçamentos e tipografia (`_variaveis.scss`).
+- **Mixins** reutilizáveis: `button-base` (estrutura comum dos botões),
+  `respond-to($breakpoint)` (media queries), `grid-columns($n)`
+  (grids responsivos), `section-spacing()` e `flex-between()`.
+- **Operadores**: `math.div()` para calcular espaçamentos proporcionais
+  (ex.: metade do espaçamento padrão em `.section-title` e `.portfolio__info`).
+- **Aninhamento** moderado com `&` para elementos e modificadores BEM
+  (ex.: `.card { &__title {...} &:hover {...} }`).
+- **`@use`** (sintaxe moderna) em vez de `@import`, com namespaces
+  (`variaveis as v`, `mixins as m`) para deixar explícita a origem de
+  cada variável/mixin usado.
+
+### Compilar o SASS
+
+```bash
+npm install       # instala o compilador sass (devDependency)
+npm run build      # compila scss/estilos.scss -> css/estilos.css
+npm run watch       # compila automaticamente a cada alteração
+```
+
+O `index.html` referencia diretamente o CSS já compilado (`css/estilos.css`),
+então o site funciona mesmo sem rodar o build — o comando só é necessário
+para quem for alterar os arquivos `.scss`.
+
 ## 📁 Estrutura do projeto
 
 ```
 agencia-criativa-web/
 ├── index.html
+├── package.json
+├── scss/
+│   ├── _variaveis.scss
+│   ├── _mixins.scss
+│   ├── _base.scss
+│   ├── _layout.scss
+│   ├── _componentes.scss
+│   └── estilos.scss
 ├── css/
-│   └── style.css
+│   └── estilos.css        (gerado via `npm run build`)
 ├── js/
 │   └── script.js
 └── README.md

@@ -1,0 +1,12 @@
+// ==========================================================================
+// estilos.scss
+// Arquivo principal — importa todos os partials com @use (sintaxe moderna,
+// substitui o antigo @import). A ordem importa: variáveis e mixins primeiro,
+// pois base/layout/componentes dependem deles.
+// ==========================================================================
+
+@use "variaveis";
+@use "mixins";
+@use "base";
+@use "layout";
+@use "componentes";

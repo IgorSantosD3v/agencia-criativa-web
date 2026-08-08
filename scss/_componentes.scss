@@ -1,0 +1,143 @@
+// ==========================================================================
+// _componentes.scss
+// Blocos reutilizáveis (BEM) usados em mais de uma seção do site:
+// botão, card, formulário e depoimento.
+// ==========================================================================
+
+@use "variaveis" as v;
+@use "mixins" as m;
+
+// --- Botão ---
+.btn {
+  @include m.button-base;
+
+  &--primary {
+    background-color: v.$color-primary;
+    color: v.$color-surface;
+
+    &:hover {
+      background-color: v.$color-primary-dark;
+      transform: translateY(-2px);
+    }
+  }
+
+  &--ghost {
+    border: 1.5px solid v.$color-ink;
+    color: v.$color-ink;
+
+    &:hover {
+      background-color: v.$color-ink;
+      color: v.$color-surface;
+    }
+  }
+
+  &--block {
+    width: 100%;
+  }
+}
+
+// --- Card (usado na seção de serviços) ---
+.card {
+  background-color: v.$color-surface;
+  border: 1px solid v.$color-border;
+  border-radius: v.$radius;
+  padding: v.$space-lg;
+  transition: transform v.$transition, box-shadow v.$transition;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(26, 26, 29, 0.08);
+  }
+
+  &__number {
+    display: inline-block;
+    font-family: v.$font-display;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: v.$color-primary;
+    margin-bottom: v.$space-sm;
+  }
+
+  &__title {
+    font-family: v.$font-display;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: v.$space-xs;
+  }
+
+  &__text {
+    color: v.$color-ink-soft;
+    font-size: 0.95rem;
+  }
+}
+
+// --- Depoimento ---
+.testimonial {
+  padding: v.$space-lg;
+  border: 1px solid v.$color-border;
+  border-radius: v.$radius;
+
+  &__quote {
+    font-size: 1rem;
+    margin-bottom: v.$space-md;
+  }
+
+  &__author {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__name {
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+  &__role {
+    font-size: 0.8rem;
+    color: v.$color-ink-soft;
+  }
+}
+
+// --- Formulário de contato ---
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: v.$space-md;
+
+  @include m.respond-to(v.$breakpoint-mobile) {
+    grid-template-columns: 1fr;
+  }
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+
+    &--full {
+      grid-column: 1 / -1;
+    }
+  }
+
+  &__label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: v.$color-surface;
+  }
+
+  &__input {
+    padding: 0.85rem 1rem;
+    border-radius: v.$radius;
+    border: 1px solid transparent;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: v.$color-surface;
+
+    &::placeholder {
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    &--textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+  }
+}

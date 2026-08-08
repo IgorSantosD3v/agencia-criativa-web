@@ -1,0 +1,55 @@
+// ==========================================================================
+// _mixins.scss
+// Estilos reutilizáveis aplicados em vários componentes do projeto.
+// ==========================================================================
+
+@use "sass:math";
+@use "variaveis" as v;
+
+// Mixin de media query "mobile-first ao contrário" (max-width),
+// mantendo a mesma abordagem usada no CSS original.
+// Uso: @include respond-to(v.$breakpoint-mobile) { ... }
+@mixin respond-to($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}
+
+// Mixin base para botões: centraliza o conteúdo, define espaçamento,
+// tipografia e transição padrão. Variações (cor, borda) ficam nos
+// modificadores BEM (.btn--primary, .btn--ghost) em _componentes.scss.
+@mixin button-base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 1.8rem;
+  border-radius: v.$radius;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition:
+    transform v.$transition,
+    background-color v.$transition,
+    color v.$transition;
+}
+
+// Mixin de espaçamento vertical padrão para seções (hero, serviços,
+// portfólio etc.), evitando repetir "padding-block" em cada seletor.
+@mixin section-spacing($size: v.$space-2xl) {
+  padding-block: $size;
+}
+
+// Mixin utilitário para layouts flex comuns (header, footer, portfolio__info)
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+// Mixin de grid responsivo — recebe o número de colunas desejado,
+// usado em serviços, portfólio e depoimentos.
+@mixin grid-columns($columns, $gap: v.$space-md) {
+  display: grid;
+  grid-template-columns: repeat($columns, 1fr);
+  gap: $gap;
+}
