@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vértice — Agência Criativa Web</title>
+  <meta name="description" content="Vértice é uma agência criativa especializada em design, branding e desenvolvimento web para marcas que querem se destacar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#topo" class="header__logo">Vértice<span class="header__logo-dot">.</span></a>
+
+      <button class="header__toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li class="nav__item"><a href="#projetos" class="nav__link">Projetos</a></li>
+          <li class="nav__item"><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li class="nav__item"><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+          <li class="nav__item"><a href="#contato" class="nav__link nav__link--cta">Fale conosco</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="topo">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Design · Branding · Desenvolvimento</p>
+        <h1 class="hero__title">
+          Criamos marcas que ocupam espaço<span class="hero__title-accent">.</span>
+        </h1>
+        <p class="hero__subtitle">
+          A Vértice une estratégia e código para transformar negócios em experiências digitais memoráveis.
+        </p>
+        <div class="hero__actions">
+          <a href="#contato" class="btn btn--primary">Iniciar um projeto</a>
+          <a href="#projetos" class="btn btn--ghost">Ver projetos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CLIENTES ===== -->
+    <section class="clients">
+      <div class="container">
+        <p class="clients__label">Marcas que já confiaram na gente</p>
+        <ul class="clients__list">
+          <li class="clients__item">Norte Studio</li>
+          <li class="clients__item">Bloom&amp;Co</li>
+          <li class="clients__item">Rota Digital</li>
+          <li class="clients__item">Cedro Bank</li>
+          <li class="clients__item">Aurora Foods</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== SERVIÇOS ===== -->
+    <section class="services" id="servicos">
+      <div class="container">
+        <h2 class="section-title">O que fazemos</h2>
+        <p class="section-subtitle">Do conceito ao lançamento, cuidamos de cada etapa da sua presença digital.</p>
+
+        <div class="services__grid">
+          <article class="card">
+            <span class="card__number">01</span>
+            <h3 class="card__title">Identidade Visual</h3>
+            <p class="card__text">Construção de marcas com personalidade: logotipo, paleta, tipografia e sistema visual completo.</p>
+          </article>
+
+          <article class="card">
+            <span class="card__number">02</span>
+            <h3 class="card__title">Design de Interfaces</h3>
+            <p class="card__text">Sites e produtos digitais pensados em experiência, acessibilidade e conversão.</p>
+          </article>
+
+          <article class="card">
+            <span class="card__number">03</span>
+            <h3 class="card__title">Desenvolvimento Web</h3>
+            <p class="card__text">Código limpo, performático e responsivo, do landing page ao e-commerce completo.</p>
+          </article>
+
+          <article class="card">
+            <span class="card__number">04</span>
+            <h3 class="card__title">Estratégia Digital</h3>
+            <p class="card__text">Planejamento de conteúdo e presença online alinhado aos objetivos do seu negócio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJETOS ===== -->
+    <section class="portfolio" id="projetos">
+      <div class="container">
+        <h2 class="section-title section-title--light">Projetos selecionados</h2>
+
+        <div class="portfolio__grid">
+          <article class="portfolio__item portfolio__item--featured">
+            <div class="portfolio__media" style="--portfolio-color:#5B3FF2;"></div>
+            <div class="portfolio__info">
+              <h3 class="portfolio__title">Aurora Foods</h3>
+              <p class="portfolio__tag">Branding &amp; E-commerce</p>
+            </div>
+          </article>
+
+          <article class="portfolio__item">
+            <div class="portfolio__media" style="--portfolio-color:#1A1A1D;"></div>
+            <div class="portfolio__info">
+              <h3 class="portfolio__title">Cedro Bank</h3>
+              <p class="portfolio__tag">Plataforma Web</p>
+            </div>
+          </article>
+
+          <article class="portfolio__item">
+            <div class="portfolio__media" style="--portfolio-color:#C4F135;"></div>
+            <div class="portfolio__info">
+              <h3 class="portfolio__title">Norte Studio</h3>
+              <p class="portfolio__tag">Identidade Visual</p>
+            </div>
+          </article>
+
+          <article class="portfolio__item">
+            <div class="portfolio__media" style="--portfolio-color:#FF6B6B;"></div>
+            <div class="portfolio__info">
+              <h3 class="portfolio__title">Rota Digital</h3>
+              <p class="portfolio__tag">Landing Page</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section class="about" id="sobre">
+      <div class="container about__inner">
+        <div class="about__content">
+          <h2 class="section-title">Sobre a Vértice</h2>
+          <p class="about__text">
+            Somos uma agência criativa formada por designers e desenvolvedores que acreditam que bom design
+            é aquele que resolve problemas reais. Desde 2016, ajudamos empresas de todos os tamanhos a
+            construir marcas consistentes e produtos digitais que funcionam de verdade.
+          </p>
+          <ul class="about__stats">
+            <li class="about__stat">
+              <span class="about__stat-number">120+</span>
+              <span class="about__stat-label">Projetos entregues</span>
+            </li>
+            <li class="about__stat">
+              <span class="about__stat-number">98%</span>
+              <span class="about__stat-label">Clientes satisfeitos</span>
+            </li>
+            <li class="about__stat">
+              <span class="about__stat-number">8</span>
+              <span class="about__stat-label">Anos de mercado</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DEPOIMENTOS ===== -->
+    <section class="testimonials" id="depoimentos">
+      <div class="container">
+        <h2 class="section-title">O que dizem sobre nós</h2>
+
+        <div class="testimonials__grid">
+          <blockquote class="testimonial">
+            <p class="testimonial__quote">"A Vértice entendeu nossa marca melhor do que a gente mesmo. O resultado superou as expectativas."</p>
+            <footer class="testimonial__author">
+              <span class="testimonial__name">Marina Costa</span>
+              <span class="testimonial__role">CEO, Bloom&amp;Co</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p class="testimonial__quote">"Processo transparente do início ao fim, com um time que realmente escuta o cliente."</p>
+            <footer class="testimonial__author">
+              <span class="testimonial__name">Rafael Lima</span>
+              <span class="testimonial__role">Fundador, Rota Digital</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p class="testimonial__quote">"O novo site aumentou nossa conversão em semanas. Trabalho técnico impecável."</p>
+            <footer class="testimonial__author">
+              <span class="testimonial__name">Juliana Prado</span>
+              <span class="testimonial__role">Marketing, Cedro Bank</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="contact" id="contato">
+      <div class="container contact__inner">
+        <div class="contact__intro">
+          <h2 class="section-title section-title--light">Vamos criar algo juntos?</h2>
+          <p class="contact__text">Conte um pouco sobre seu projeto e retornamos em até um dia útil.</p>
+        </div>
+
+        <form class="form" action="#" method="post">
+          <div class="form__group">
+            <label class="form__label" for="nome">Nome</label>
+            <input class="form__input" type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="email">E-mail</label>
+            <input class="form__input" type="email" id="email" name="email" placeholder="seu@email.com" required>
+          </div>
+
+          <div class="form__group form__group--full">
+            <label class="form__label" for="mensagem">Mensagem</label>
+            <textarea class="form__input form__input--textarea" id="mensagem" name="mensagem" rows="5" placeholder="Conte sobre seu projeto" required></textarea>
+          </div>
+
+          <div class="form__group form__group--full">
+            <button type="submit" class="btn btn--primary btn--block">Enviar mensagem</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">Vértice<span class="header__logo-dot">.</span></span>
+        <p class="footer__tagline">Agência criativa de design e desenvolvimento web.</p>
+      </div>
+
+      <nav class="footer__nav">
+        <a href="#servicos" class="footer__link">Serviços</a>
+        <a href="#projetos" class="footer__link">Projetos</a>
+        <a href="#sobre" class="footer__link">Sobre</a>
+        <a href="#contato" class="footer__link">Contato</a>
+      </nav>
+
+      <p class="footer__copy">&copy; 2026 Vértice. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
